@@ -1,0 +1,96 @@
+{
+  "info": {
+    "name": "Fuel Price Route Optimizer API",
+    "description": "API collection for testing the fuel price route optimizer",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Optimize Route - New York to Los Angeles",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start_location\": {\n    \"latitude\": 40.7128,\n    \"longitude\": -74.0060\n  },\n  \"end_location\": {\n    \"latitude\": 34.0522,\n    \"longitude\": -118.2437\n  }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/optimize-route/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "optimize-route",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "Optimize Route - Short Distance",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start_location\": {\n    \"latitude\": 40.7128,\n    \"longitude\": -74.0060\n  },\n  \"end_location\": {\n    \"latitude\": 40.7589,\n    \"longitude\": -73.9851\n  }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/optimize-route/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "optimize-route",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "Optimize Route - Chicago to Dallas",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start_location\": {\n    \"latitude\": 41.8781,\n    \"longitude\": -87.6298\n  },\n  \"end_location\": {\n    \"latitude\": 32.7767,\n    \"longitude\": -96.7970\n  }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/optimize-route/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "optimize-route",
+            ""
+          ]
+        }
+      }
+    }
+  ]
+}
